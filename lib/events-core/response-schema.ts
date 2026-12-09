@@ -1,6 +1,6 @@
 import { z } from "zod"
 
-const uuid = z.string().uuid()
+const uuid = z.guid()
 const token = z.string().regex(/^[A-Za-z0-9_-]{43}$/)
 const event = z.object({
   id: uuid, title: z.string(), slug: z.string(), description: z.string().nullable(),
